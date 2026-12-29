@@ -68,7 +68,7 @@
     "boxen": "^5.1.2",
     "gradient-string": "^2.0.2",
     "figlet": "^1.7.0",
-    "node-fetch": "^2.7.0"
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "prettier": "^3.0.0",
